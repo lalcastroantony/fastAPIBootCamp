@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
 from typing import List, Optional
-import models
-import schemas
+from app.models import models
+from app.schemas import schemas
 
 
 def get_user(db: Session, user_id: int) -> Optional[models.User]:
